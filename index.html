@@ -1,11 +1,75 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeAcademy Hub - Вход</title>
+  <link rel="stylesheet" href="style/style.css">
 </head>
 <body>
-    
+  <!-- Анимированный фон -->
+  <div class="code-background" id="codeBackground"></div>
+
+  <!-- Левая панель -->
+  <div class="auth-container">
+    <div class="logo-section">
+      <div class="logo">
+        <div class="logo-icon"></div>
+        <div class="logo-text">CodeAcademy Hub</div>
+      </div>
+      <div class="welcome-text">Добро пожаловать!</div>
+      <div class="tagline">Платформа для преподавателей и студентов</div>
+    </div>
+
+    <form class="form-section">
+      <div class="form-group">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-input" placeholder="Введите ваш email" required>
+      </div>
+      
+      <div class="form-group">
+        <label class="form-label">Пароль</label>
+        <div class="password-wrapper">
+          <input type="password" class="form-input" id="passwordInput" placeholder="Введите пароль" required>
+          <button type="button" class="password-toggle">👁</button>
+        </div>
+      </div>
+
+      <button class="login-btn">Войти</button>
+      <div class="divider"><span>или</span></div>
+      <button class="google-btn">🎓 Войти через университет</button>
+
+      <div class="register-link">
+        Нет аккаунта? <a href="#">Зарегистрироваться</a>
+      </div>
+    </form>
+  </div>
+
+  <!-- Правая панель -->
+  <div class="info-panel">
+    <div class="hero-content">
+      <h1 class="hero-title">Изучай программирование и математику</h1>
+      <p class="hero-subtitle">Эффективная платформа обучения</p>
+      <div class="features-card">
+        <h3 class="features-title">Множество IT-дисциплин</h3>
+        <p class="features-text">Алгоритмы, базы данных, frontend, backend и многое другое.</p>
+      </div>
+    </div>
+    <div class="nav-arrows">
+      <div class="nav-arrow">←</div>
+      <div class="nav-arrow">→</div>
+    </div>
+  </div>
+
+  <!-- Селектор языков -->
+  <div class="language-selector">
+    <button class="lang-btn active">RU</button>
+    <button class="lang-btn">EN</button>
+  </div>
+
+  <!-- Скрипты -->
+  <script src="js/background.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
